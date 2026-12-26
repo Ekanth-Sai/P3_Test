@@ -35,7 +35,7 @@
   "devDependencies": {
     "@angular/build": "^20.3.8",
     "@angular/cdk": "^20.2.11",
-    "@angular/cli": "^20.3.8",
+    "@angular/cli": "^22.3.0",
     "@angular/compiler-cli": "^20.3.0",
     "@angular/material": "^20.2.11",
     "@types/jasmine": "~5.1.0",
